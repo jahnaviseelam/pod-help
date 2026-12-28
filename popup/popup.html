@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodHelp</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="PodHelp" class="logo" />
+        <div>
+          <h1>PodHelp</h1>
+          <p class="subtitle">Podcast Terminology Assistant</p>
+        </div>
+      </div>
+      <label class="switch" title="Turn PodHelp On/Off">
+        <input type="checkbox" id="toggle-enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="status-card" id="status-card">
+      <div class="status-row">
+        <span class="status-dot" id="status-dot"></span>
+        <span id="status-text">Checking YouTube tab...</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-val" id="stat-detected">0</span>
+          <span class="stat-lbl">Live Terms</span>
+        </div>
+        <div class="stat">
+          <span class="stat-val" id="stat-saved">0</span>
+          <span class="stat-lbl">Saved</span>
+        </div>
+        <div class="stat">
+          <span class="stat-val" id="stat-dict">0</span>
+          <span class="stat-lbl">Dictionary</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="settings">
+      <div class="field">
+        <label for="listen-mode">Listening Source</label>
+        <select id="listen-mode">
+          <option value="captions">YouTube Captions (Recommended)</option>
+          <option value="microphone">Live Microphone (Speech-to-Text)</option>
+        </select>
+      </div>
+
+      <label class="check-row">
+        <input type="checkbox" id="toggle-autocaptions" />
+        <span>Auto-enable YouTube captions (CC)</span>
+      </label>
+
+      <label class="check-row">
+        <input type="checkbox" id="toggle-online" />
+        <span>Online fallback for rare unknown words</span>
+      </label>
+    </section>
+
+    <footer class="actions">
+      <button class="btn primary" id="btn-open-panel">Show Side Pop-up</button>
+      <button class="btn secondary" id="btn-export">Export Saved</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

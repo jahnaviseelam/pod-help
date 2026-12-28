@@ -1,0 +1,1418 @@
+[
+  {
+    "term": "ubiquitous",
+    "phonetic": "/juːˈbɪk.wɪ.təs/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Present, appearing, or found everywhere at the same time.",
+    "example": "Smartphones have become ubiquitous in modern daily life."
+  },
+  {
+    "term": "ephemeral",
+    "phonetic": "/ɪˈfɛm.ər.əl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Lasting for a very short time; fleeting or temporary.",
+    "example": "Social media trends are often ephemeral."
+  },
+  {
+    "term": "pragmatic",
+    "phonetic": "/præɡˈmæt.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Dealing with things sensibly and realistically based on practical considerations rather than pure theory.",
+    "example": "She took a pragmatic approach to solving the budget shortfall."
+  },
+  {
+    "term": "esoteric",
+    "phonetic": "/ˌɛs.əˈtɛr.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Intended for or likely to be understood by only a small number of people with specialized knowledge.",
+    "example": "The podcast drifted into esoteric details of string theory."
+  },
+  {
+    "term": "obfuscate",
+    "phonetic": "/ˈɒb.fʌs.keɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To deliberately make something unclear, obscure, or hard to understand.",
+    "example": "Complex jargon can obfuscate a simple point."
+  },
+  {
+    "term": "exacerbate",
+    "phonetic": "/ɪɡˈzæs.ər.beɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To make a problem, bad situation, or negative feeling worse.",
+    "example": "Rising interest rates can exacerbate housing affordability issues."
+  },
+  {
+    "term": "mitigate",
+    "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To make something less severe, harmful, or painful.",
+    "example": "Diversifying investments helps mitigate financial risk."
+  },
+  {
+    "term": "proliferate",
+    "phonetic": "/prəˈlɪf.ər.eɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To increase rapidly in numbers or multiply quickly.",
+    "example": "AI tools have proliferated across every software category."
+  },
+  {
+    "term": "extrapolate",
+    "phonetic": "/ɪkˈstræp.ə.leɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To estimate or conclude something by extending known information or trends into the unknown.",
+    "example": "Analysts extrapolate future growth from past quarterly data."
+  },
+  {
+    "term": "synthesize",
+    "phonetic": "/ˈsɪn.θə.saɪz/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To combine multiple ideas, facts, or elements into a coherent whole.",
+    "example": "Good interviewers synthesize complex research for listeners."
+  },
+  {
+    "term": "nuance",
+    "phonetic": "/ˈnjuː.ɑːns/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A subtle difference in meaning, expression, or detail.",
+    "example": "The debate lacked nuance and reduced everything to extremes."
+  },
+  {
+    "term": "caveat",
+    "phonetic": "/ˈkæv.i.æt/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A warning, condition, or limitation attached to a statement or agreement.",
+    "example": "The study is promising, with one major caveat regarding sample size."
+  },
+  {
+    "term": "juxtapose",
+    "phonetic": "/ˌdʒʌk.stəˈpoʊz/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To place two things side by side to highlight their contrast or comparison.",
+    "example": "The documentary juxtaposed wealth and poverty in the same neighborhood."
+  },
+  {
+    "term": "catalyst",
+    "phonetic": "/ˈkæt.əl.ɪst/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A person or event that precipitates rapid change or action.",
+    "example": "Remote work was a catalyst for suburban housing demand."
+  },
+  {
+    "term": "dichotomy",
+    "phonetic": "/daɪˈkɒt.ə.mi/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A sharp division or contrast between two opposing things or ideas.",
+    "example": "There is often a false dichotomy between speed and quality."
+  },
+  {
+    "term": "paradox",
+    "phonetic": "/ˈpær.ə.dɒks/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A seemingly contradictory statement or situation that may nonetheless be true.",
+    "example": "The paradox of choice suggests too many options can make us less happy."
+  },
+  {
+    "term": "anomaly",
+    "phonetic": "/əˈnɒm.ə.li/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "Something that deviates from what is standard, normal, or expected.",
+    "example": "That sudden spike in traffic was a statistical anomaly."
+  },
+  {
+    "term": "corollary",
+    "phonetic": "/ˈkɒr.ə.ler.i/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A direct or natural consequence or result of something already proved or stated.",
+    "example": "Higher autonomy has a natural corollary: higher accountability."
+  },
+  {
+    "term": "visceral",
+    "phonetic": "/ˈvɪs.ər.əl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Relating to deep inward feelings or gut instincts rather than intellect.",
+    "example": "Listeners had a visceral reaction to the personal story."
+  },
+  {
+    "term": "tacit",
+    "phonetic": "/ˈtæs.ɪt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Understood or implied without being stated openly.",
+    "example": "Craftsmanship relies heavily on tacit knowledge."
+  },
+  {
+    "term": "intrinsic",
+    "phonetic": "/ɪnˈtrɪn.zɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Belonging naturally; essential and inherent to the nature of something.",
+    "example": "Curiosity provides intrinsic motivation to learn."
+  },
+  {
+    "term": "extrinsic",
+    "phonetic": "/ɪkˈstrɪn.zɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Coming from outside; not part of the essential nature of something.",
+    "example": "Bonuses and trophies are extrinsic rewards."
+  },
+  {
+    "term": "anecdotal",
+    "phonetic": "/ˌæn.ɪkˈdoʊ.təl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Based on personal stories or isolated examples rather than systematic data.",
+    "example": "Anecdotal evidence is compelling, but clinical trials are stronger."
+  },
+  {
+    "term": "empirical",
+    "phonetic": "/ɪmˈpɪr.ɪ.kəl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Based on observation, measurement, and experience rather than pure theory.",
+    "example": "We need empirical data before making policy changes."
+  },
+  {
+    "term": "arbitrary",
+    "phonetic": "/ˈɑːr.bɪ.trer.i/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Based on random choice or personal whim rather than a logical system.",
+    "example": "The deadline felt completely arbitrary."
+  },
+  {
+    "term": "ambiguous",
+    "phonetic": "/æmˈbɪɡ.ju.əs/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Open to more than one interpretation; unclear or inexact.",
+    "example": "The contract language was intentionally ambiguous."
+  },
+  {
+    "term": "contentious",
+    "phonetic": "/kənˈtɛn.ʃəs/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Causing or likely to cause heated argument or controversy.",
+    "example": "AI copyright law remains a contentious topic."
+  },
+  {
+    "term": "systemic",
+    "phonetic": "/sɪˈstɛm.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Relating to or affecting an entire system rather than just one isolated part.",
+    "example": "The crash revealed systemic flaws in the banking sector."
+  },
+  {
+    "term": "endemic",
+    "phonetic": "/ɛnˈdɛm.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Regularly found among particular people or in a certain area or industry.",
+    "example": "Burnout has become endemic in high-pressure startups."
+  },
+  {
+    "term": "quintessential",
+    "phonetic": "/ˌkwɪn.tɪˈsɛn.ʃəl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Representing the most perfect or typical example of a quality or class.",
+    "example": "He is the quintessential Silicon Valley founder."
+  },
+  {
+    "term": "serendipity",
+    "phonetic": "/ˌsɛr.ənˈdɪp.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "The occurrence of finding valuable or pleasant things by chance.",
+    "example": "Many scientific breakthroughs happen through serendipity."
+  },
+  {
+    "term": "idiosyncrasy",
+    "phonetic": "/ˌɪd.i.oʊˈsɪŋ.krə.si/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A distinctive or peculiar habit, trait, or quirk of an individual or system.",
+    "example": "Every programming language has its own idiosyncrasies."
+  },
+  {
+    "term": "dogmatic",
+    "phonetic": "/dɒɡˈmæt.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Inclined to lay down principles as undeniably true without considering evidence.",
+    "example": "Avoid being dogmatic when testing new product ideas."
+  },
+  {
+    "term": "pedantic",
+    "phonetic": "/pɪˈdæn.tɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Excessively concerned with minor details, rules, or showing off book learning.",
+    "example": "Correcting grammar mid-argument can sound pedantic."
+  },
+  {
+    "term": "succinct",
+    "phonetic": "/səkˈsɪŋkt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Briefly and clearly expressed; concise.",
+    "example": "She gave a succinct summary of the 80-page report."
+  },
+  {
+    "term": "verbose",
+    "phonetic": "/vɜːrˈboʊs/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Using or expressed in more words than are needed.",
+    "example": "The explanation was overly verbose."
+  },
+  {
+    "term": "lucid",
+    "phonetic": "/ˈluː.sɪd/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Expressed clearly; easy to understand.",
+    "example": "His lucid explanation of quantum mechanics helped everyone."
+  },
+  {
+    "term": "paradigm",
+    "phonetic": "/ˈpær.ə.daɪm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "A typical example, pattern, or fundamental framework of how something works.",
+    "example": "Large language models represent a paradigm shift in computing."
+  },
+  {
+    "term": "zeitgeist",
+    "phonetic": "/ˈzaɪt.ɡaɪst/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The defining spirit, mood, or cultural climate of a particular period in history.",
+    "example": "The podcast captured the tech zeitgeist of the 2020s."
+  },
+  {
+    "term": "cognitive dissonance",
+    "phonetic": "/ˈkɒɡ.nɪ.tɪv ˈdɪs.ə.nəns/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "Mental discomfort caused by holding two conflicting beliefs, values, or attitudes at once.",
+    "example": "He felt cognitive dissonance after praising a product he secretly disliked."
+  },
+  {
+    "term": "confirmation bias",
+    "phonetic": "/ˌkɒn.fərˈmeɪ.ʃən ˈbaɪ.əs/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "The tendency to search for, interpret, and remember information that confirms existing beliefs.",
+    "example": "Confirmation bias makes us ignore data that contradicts our thesis."
+  },
+  {
+    "term": "dunning-kruger effect",
+    "phonetic": "/ˈdʌn.ɪŋ ˈkruː.ɡər/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "A cognitive bias where people with limited knowledge in a domain overestimate their competence.",
+    "example": "Beginners often experience the Dunning-Kruger effect before realizing how deep a field is."
+  },
+  {
+    "term": "survivorship bias",
+    "phonetic": "/sərˈvaɪ.vər.ʃɪp ˈbaɪ.əs/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "A logical error of focusing only on successful examples while overlooking the many failures.",
+    "example": "Studying only billionaire dropouts suffers from survivorship bias."
+  },
+  {
+    "term": "sunk cost fallacy",
+    "phonetic": "/sʌŋk kɒst ˈfæl.ə.si/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "Continuing an endeavor because of previously invested time, money, or effort, even when quitting is rational.",
+    "example": "Staying in a failing project just because you spent two years on it is the sunk cost fallacy."
+  },
+  {
+    "term": "heuristic",
+    "phonetic": "/hjʊəˈrɪs.tɪk/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "A practical mental shortcut or rule of thumb that helps solve problems quickly, though not always perfectly.",
+    "example": "Experienced doctors use clinical heuristics to narrow down diagnoses."
+  },
+  {
+    "term": "epistemology",
+    "phonetic": "/ɪˌpɪs.təˈmɒl.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The branch of philosophy concerned with the nature, origin, and limits of human knowledge.",
+    "example": "Asking 'how do we know this is true?' is a question of epistemology."
+  },
+  {
+    "term": "ontology",
+    "phonetic": "/ɒnˈtɒl.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The philosophical study of the nature of being, existence, and how entities are categorized.",
+    "example": "In AI, an ontology defines how concepts and relationships are structured."
+  },
+  {
+    "term": "empiricism",
+    "phonetic": "/ɪmˈpɪr.ɪ.sɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The theory that all knowledge originates from sensory experience and observable evidence.",
+    "example": "Modern science is rooted in empiricism."
+  },
+  {
+    "term": "determinism",
+    "phonetic": "/dɪˈtɜːr.mɪ.nɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The philosophical view that all events, including human choices, are ultimately determined by prior causes.",
+    "example": "Neuroscience podcasts often debate free will versus determinism."
+  },
+  {
+    "term": "stoicism",
+    "phonetic": "/ˈstoʊ.ɪ.sɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "An ancient philosophy teaching self-control, resilience, and focusing only on what is within your control.",
+    "example": "Stoicism helps founders stay calm during market downturns."
+  },
+  {
+    "term": "utilitarianism",
+    "phonetic": "/juːˌtɪl.ɪˈter.i.ə.nɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "An ethical theory stating that the best action is the one that maximizes overall happiness or utility.",
+    "example": "Public health triage often relies on utilitarianism."
+  },
+  {
+    "term": "existentialism",
+    "phonetic": "/ˌɛɡ.zɪˈstɛn.ʃəl.ɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "A philosophy emphasizing individual freedom, responsibility, and creating your own meaning in an absurd world.",
+    "example": "Sartre and Camus are central figures in existentialism."
+  },
+  {
+    "term": "nihilism",
+    "phonetic": "/ˈnaɪ.ɪ.lɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The belief that life lacks inherent meaning, purpose, or intrinsic value.",
+    "example": "Optimistic nihilism says if nothing matters, you're free to enjoy life."
+  },
+  {
+    "term": "dialectic",
+    "phonetic": "/ˌdaɪ.əˈlɛk.tɪk/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "A method of investigating truth through reasoned dialogue between opposing viewpoints.",
+    "example": "Socratic dialectic uncovers assumptions by asking probing questions."
+  },
+  {
+    "term": "tautology",
+    "phonetic": "/tɔːˈtɒl.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "Saying the same thing twice in different words, or a statement that is trivially true by definition.",
+    "example": "'It will either rain or not rain' is a logical tautology."
+  },
+  {
+    "term": "metacognition",
+    "phonetic": "/ˌmɛt.ə.kɒɡˈnɪʃ.ən/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "Awareness and understanding of one's own thought processes — thinking about thinking.",
+    "example": "Journaling improves metacognition and emotional regulation."
+  },
+  {
+    "term": "neuroplasticity",
+    "phonetic": "/ˌnjʊər.oʊ.plæˈstɪs.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The brain's ability to reorganize itself by forming new neural connections throughout life.",
+    "example": "Learning a new instrument leverages neuroplasticity."
+  },
+  {
+    "term": "dopamine",
+    "phonetic": "/ˈdoʊ.pə.miːn/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A neurotransmitter linked to motivation, reward anticipation, focus, and pleasure.",
+    "example": "Infinite scroll apps trigger rapid spikes in dopamine."
+  },
+  {
+    "term": "cortisol",
+    "phonetic": "/ˈkɔːr.tɪ.sɒl/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The body's primary stress hormone, which regulates metabolism, inflammation, and fight-or-flight response.",
+    "example": "Chronic sleep deprivation keeps cortisol levels elevated."
+  },
+  {
+    "term": "homeostasis",
+    "phonetic": "/ˌhoʊ.mi.oʊˈsteɪ.sɪs/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The tendency of a biological or complex system to maintain internal stability despite external changes.",
+    "example": "Sweating is how the human body maintains thermal homeostasis."
+  },
+  {
+    "term": "neural network",
+    "phonetic": "/ˈnjʊər.əl ˈnɛt.wɜːrk/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A machine learning model inspired by the human brain, consisting of interconnected layers of nodes that learn patterns from data.",
+    "example": "Deep neural networks power modern image and speech recognition."
+  },
+  {
+    "term": "transformer",
+    "phonetic": "/trænsˈfɔːr.mər/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A deep learning architecture using self-attention mechanisms that revolutionized language models like GPT.",
+    "example": "The 2017 transformer paper reshaped the entire AI industry."
+  },
+  {
+    "term": "hallucination",
+    "phonetic": "/həˌluː.sɪˈneɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "In AI, when a model confidently generates false, fabricated, or nonsensical information.",
+    "example": "Grounding answers in verified sources reduces LLM hallucinations."
+  },
+  {
+    "term": "latency",
+    "phonetic": "/ˈleɪ.tən.si/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "The delay between initiating a request and receiving the first response.",
+    "example": "Voice assistants require ultra-low latency to feel natural."
+  },
+  {
+    "term": "throughput",
+    "phonetic": "/ˈθruː.pʊt/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "The amount of data, requests, or work a system can process in a given period of time.",
+    "example": "Batching requests increases GPU throughput."
+  },
+  {
+    "term": "inference",
+    "phonetic": "/ˈɪn.fər.əns/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "The process of running a trained AI model on new inputs to generate predictions or outputs.",
+    "example": "Inference costs matter more than training costs at scale."
+  },
+  {
+    "term": "tokenization",
+    "phonetic": "/ˌtoʊ.kən.aɪˈzeɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "Splitting text into smaller units (words, subwords, or characters) that an AI model can process.",
+    "example": "Unusual tokenization explains why LLMs sometimes struggle with spelling."
+  },
+  {
+    "term": "reinforcement learning",
+    "phonetic": "/ˌriː.ɪnˈfɔːrs.mənt ˈlɜːr.nɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "An AI training method where an agent learns by trial and error using rewards and penalties.",
+    "example": "AlphaGo mastered Go using reinforcement learning."
+  },
+  {
+    "term": "fine-tuning",
+    "phonetic": "/ˈfaɪn ˌtuː.nɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "Adapting a pre-trained AI model to a specialized task or domain using a smaller targeted dataset.",
+    "example": "We used fine-tuning to teach the model medical terminology."
+  },
+  {
+    "term": "overfitting",
+    "phonetic": "/ˌoʊ.vərˈfɪt.ɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "When a model memorizes training data too closely and fails to generalize to new, unseen data.",
+    "example": "Overfitting makes a model look great in testing but fail in production."
+  },
+  {
+    "term": "algorithm",
+    "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A step-by-step set of rules or instructions designed to perform a task or solve a problem.",
+    "example": "Recommendation algorithms decide which videos appear on your feed."
+  },
+  {
+    "term": "zero-knowledge proof",
+    "phonetic": "/ˈzɪər.oʊ ˈnɒl.ɪdʒ pruːf/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A cryptographic method allowing one party to prove a statement is true without revealing any underlying data.",
+    "example": "Zero-knowledge proofs can verify your age without exposing your birthdate."
+  },
+  {
+    "term": "microservices",
+    "phonetic": "/ˈmaɪ.kroʊˌsɜːr.vɪs.ɪz/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A software architecture where an application is built as a suite of small, independently deployable services.",
+    "example": "Large teams adopt microservices so different squads can ship independently."
+  },
+  {
+    "term": "edge computing",
+    "phonetic": "/ɛdʒ kəmˈpjuː.tɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "Processing data locally on or near the user's device instead of sending everything to a distant cloud server.",
+    "example": "Edge computing enables instant face unlock without internet access."
+  },
+  {
+    "term": "quantum computing",
+    "phonetic": "/ˈkwɒn.təm kəmˈpjuː.tɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "Computing that uses quantum bits (qubits) capable of superposition to solve specialized problems exponentially faster.",
+    "example": "Quantum computing could accelerate molecular drug discovery."
+  },
+  {
+    "term": "stochastic",
+    "phonetic": "/stəˈkæs.tɪk/",
+    "partOfSpeech": "adjective",
+    "category": "AI & Tech",
+    "meaning": "Involving randomness or probability; having a random probability distribution that can be analyzed statistically.",
+    "example": "Language models are stochastic systems, so the same prompt can yield varied answers."
+  },
+  {
+    "term": "orthogonal",
+    "phonetic": "/ɔːrˈθɒɡ.ə.nəl/",
+    "partOfSpeech": "adjective",
+    "category": "AI & Tech",
+    "meaning": "Statistically or conceptually independent; unrelated or at right angles to another issue.",
+    "example": "Pricing strategy is orthogonal to the engineering bug we are fixing."
+  },
+  {
+    "term": "inflation",
+    "phonetic": "/ɪnˈfleɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A general rise in prices and a corresponding fall in the purchasing power of money over time.",
+    "example": "High inflation erodes the real value of cash savings."
+  },
+  {
+    "term": "stagflation",
+    "phonetic": "/stæɡˈfleɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A painful economic condition combining stagnant growth, high unemployment, and high inflation.",
+    "example": "Central banks dread stagflation because rate hikes hurt growth further."
+  },
+  {
+    "term": "quantitative easing",
+    "phonetic": "/ˈkwɒn.tɪ.tə.tɪv ˈiː.zɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A central bank policy of buying financial assets to inject money into the economy and lower long-term interest rates.",
+    "example": "Quantitative easing helped stabilize markets after 2008."
+  },
+  {
+    "term": "monetary policy",
+    "phonetic": "/ˈmɒn.ɪ.tər.i ˈpɒl.ə.si/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Actions by a central bank (like adjusting interest rates) to manage money supply and inflation.",
+    "example": "Tight monetary policy cools down an overheating economy."
+  },
+  {
+    "term": "fiscal policy",
+    "phonetic": "/ˈfɪs.kəl ˈpɒl.ə.si/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Government decisions on taxation and public spending to influence the economy.",
+    "example": "Infrastructure bills are a form of expansionary fiscal policy."
+  },
+  {
+    "term": "liquidity",
+    "phonetic": "/lɪˈkwɪd.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "How quickly and easily an asset can be converted into cash without losing value.",
+    "example": "Real estate has much lower liquidity than public stocks."
+  },
+  {
+    "term": "amortization",
+    "phonetic": "/ˌæm.ər.taɪˈzeɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Gradually paying off a debt or spreading the cost of an intangible asset over time.",
+    "example": "Your mortgage schedule shows loan amortization over 30 years."
+  },
+  {
+    "term": "arbitrage",
+    "phonetic": "/ˈɑːr.bɪ.trɑːʒ/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Taking advantage of a price difference between two or more markets to make a low-risk profit.",
+    "example": "High-frequency traders profit from millisecond price arbitrage."
+  },
+  {
+    "term": "ebitda",
+    "phonetic": "/ˌiː.bɪtˈdɑː/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Earnings Before Interest, Taxes, Depreciation, and Amortization — a measure of core operating profitability.",
+    "example": "Private equity buyers often value companies as a multiple of EBITDA."
+  },
+  {
+    "term": "opportunity cost",
+    "phonetic": "/ˌɒp.ərˈtjuː.nɪ.ti kɒst/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "The value of the next best alternative you give up when making a choice.",
+    "example": "The opportunity cost of building feature A is delaying feature B."
+  },
+  {
+    "term": "asymmetric information",
+    "phonetic": "/ˌeɪ.sɪˈmɛt.rɪk ˌɪn.fərˈmeɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A situation where one party in a transaction knows significantly more than the other.",
+    "example": "Used car markets famously suffer from asymmetric information."
+  },
+  {
+    "term": "moral hazard",
+    "phonetic": "/ˈmɒr.əl ˈhæz.ərd/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Taking excessive risks because someone else will bear the cost if things go wrong.",
+    "example": "Guaranteed bank bailouts can create moral hazard."
+  },
+  {
+    "term": "fiat currency",
+    "phonetic": "/ˈfiː.æt ˈkɜːr.ən.si/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Government-issued money that is not backed by a physical commodity like gold, deriving value from trust and law.",
+    "example": "The US dollar and the Euro are fiat currencies."
+  },
+  {
+    "term": "product-market fit",
+    "phonetic": "/ˈprɒd.ʌkt ˈmɑːr.kɪt fɪt/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "The degree to which a product satisfies a strong, real market demand.",
+    "example": "Don't scale marketing until you have clear product-market fit."
+  },
+  {
+    "term": "moat",
+    "phonetic": "/moʊt/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "A durable competitive advantage that protects a business from rivals copying it.",
+    "example": "Proprietary data and switching costs form a strong moat."
+  },
+  {
+    "term": "network effect",
+    "phonetic": "/ˈnɛt.wɜːrk ɪˈfɛkt/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "When a product or service becomes more valuable to each user as more people use it.",
+    "example": "Messaging apps benefit massively from network effects."
+  },
+  {
+    "term": "flywheel",
+    "phonetic": "/ˈflaɪ.wiːl/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "A self-reinforcing business loop where small wins build momentum that compounds over time.",
+    "example": "Lower prices drive more customers, which attracts more sellers, powering the flywheel."
+  },
+  {
+    "term": "burn rate",
+    "phonetic": "/bɜːrn reɪt/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "The speed at which a startup spends its cash reserves before becoming profitable.",
+    "example": "Cutting cloud costs lowered their monthly burn rate by 30%."
+  },
+  {
+    "term": "venture capital",
+    "phonetic": "/ˈvɛn.tʃər ˈkæp.ɪ.təl/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "Financing provided by investors to high-growth, high-risk startups in exchange for equity.",
+    "example": "They raised $5M in venture capital to expand into Europe."
+  },
+  {
+    "term": "bootstrapping",
+    "phonetic": "/ˈbuːt.stræp.ɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "Building and growing a business using personal savings and revenue without outside investor funding.",
+    "example": "Bootstrapping let the founders keep 100% ownership."
+  },
+  {
+    "term": "zero-sum game",
+    "phonetic": "/ˈzɪər.oʊ sʌm ɡeɪm/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "A situation where one participant's gain is exactly balanced by another participant's loss.",
+    "example": "Wealth creation isn't a zero-sum game; innovation grows the pie."
+  },
+  {
+    "term": "pareto principle",
+    "phonetic": "/pəˈreɪ.toʊ ˈprɪn.sɪ.pəl/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "The 80/20 rule: roughly 80% of outcomes come from 20% of causes or inputs.",
+    "example": "By the Pareto principle, 20% of features drive 80% of daily usage."
+  },
+  {
+    "term": "first-principles thinking",
+    "phonetic": "/fɜːrst ˈprɪn.sɪ.pəlz/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "Breaking a problem down to its most basic, undeniable truths and reasoning up from there instead of copying convention.",
+    "example": "Rocket reusability came from first-principles thinking about raw material costs."
+  },
+  {
+    "term": "vertical integration",
+    "phonetic": "/ˈvɜːr.tɪ.kəl ˌɪn.tɪˈɡreɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "When a company controls multiple stages of its supply chain, from raw materials to final retail.",
+    "example": "Designing its own chips gave the company tight vertical integration."
+  },
+  {
+    "term": "churn",
+    "phonetic": "/tʃɜːrn/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "The rate at which customers cancel subscriptions or stop doing business with a company.",
+    "example": "Reducing monthly churn is essential for SaaS growth."
+  },
+  {
+    "term": "crispr",
+    "phonetic": "/ˈkrɪs.pər/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A precise gene-editing technology that allows scientists to cut and modify DNA sequences.",
+    "example": "CRISPR is being tested to cure genetic blood disorders."
+  },
+  {
+    "term": "epigenetics",
+    "phonetic": "/ˌɛp.ɪ.dʒəˈnɛt.ɪks/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The study of how behaviors and environment cause changes that affect the way genes are turned on or off without altering DNA sequence.",
+    "example": "Stress and diet can leave lasting marks through epigenetics."
+  },
+  {
+    "term": "microbiome",
+    "phonetic": "/ˌmaɪ.kroʊˈbaɪ.oʊm/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The community of trillions of bacteria, fungi, and microbes living in and on the human body, especially the gut.",
+    "example": "Fiber-rich diets support a diverse gut microbiome."
+  },
+  {
+    "term": "placebo effect",
+    "phonetic": "/pləˈsiː.boʊ ɪˈfɛkt/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A real physiological or psychological improvement caused by a person's belief in a treatment rather than active ingredients.",
+    "example": "Clinical trials compare drugs against a sugar pill to control for the placebo effect."
+  },
+  {
+    "term": "falsifiability",
+    "phonetic": "/ˌfɔːl.sɪ.faɪ.əˈbɪl.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The capacity for a claim or hypothesis to be tested and potentially proven wrong by evidence.",
+    "example": "Karl Popper argued falsifiability separates science from pseudoscience."
+  },
+  {
+    "term": "entropy",
+    "phonetic": "/ˈɛn.trə.pi/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A measure of disorder or randomness in a system; in physics, systems naturally move toward higher entropy.",
+    "example": "Without constant maintenance, codebases suffer from software entropy."
+  },
+  {
+    "term": "quantum entanglement",
+    "phonetic": "/ˈkwɒn.təm ɪnˈtæŋ.ɡəl.mənt/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A quantum phenomenon where two particles become linked so the state of one instantaneously correlates with the other regardless of distance.",
+    "example": "Einstein famously called quantum entanglement 'spooky action at a distance.'"
+  },
+  {
+    "term": "circadian rhythm",
+    "phonetic": "/sɜːrˈkeɪ.di.ən ˈrɪð.əm/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The body's internal 24-hour biological clock that regulates sleep-wake cycles and hormone release.",
+    "example": "Morning sunlight helps anchor your circadian rhythm."
+  },
+  {
+    "term": "autophagy",
+    "phonetic": "/ɔːˈtɒf.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The cellular 'self-cleaning' process where cells break down and recycle damaged components.",
+    "example": "Fasting and exercise can stimulate autophagy."
+  },
+  {
+    "term": "hegemony",
+    "phonetic": "/hɪˈɡɛm.ə.ni/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "Dominance or leadership of one country, group, or ideology over others.",
+    "example": "The episode explored the shift away from dollar hegemony."
+  },
+  {
+    "term": "sovereignty",
+    "phonetic": "/ˈsɒv.rən.ti/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "Supreme power or authority of a state to govern itself without outside interference.",
+    "example": "Data sovereignty laws require user data to stay within national borders."
+  },
+  {
+    "term": "fiduciary",
+    "phonetic": "/fɪˈdjuː.ʃər.i/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "A person or organization legally and ethically obligated to act solely in another's best financial interest.",
+    "example": "Board members have a fiduciary duty to shareholders."
+  },
+  {
+    "term": "antitrust",
+    "phonetic": "/ˌæn.tiˈtrʌst/",
+    "partOfSpeech": "adjective",
+    "category": "Politics & Law",
+    "meaning": "Relating to laws designed to prevent monopolies and promote fair competition.",
+    "example": "Regulators filed an antitrust lawsuit against the tech giant."
+  },
+  {
+    "term": "regulatory capture",
+    "phonetic": "/ˈrɛɡ.jə.lə.tɔːr.i ˈkæp.tʃər/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "When a government regulatory agency ends up serving the interests of the industry it is supposed to police.",
+    "example": "Critics warned that strict licensing rules were a sign of regulatory capture."
+  },
+  {
+    "term": "jurisprudence",
+    "phonetic": "/ˌdʒʊər.ɪsˈpruː.dəns/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "The theory, philosophy, and science of law.",
+    "example": "Supreme Court jurisprudence evolves over decades."
+  },
+  {
+    "term": "meritocracy",
+    "phonetic": "/ˌmɛr.ɪˈtɒk.rə.si/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "A social or organizational system where advancement is based on ability and achievement rather than wealth or status.",
+    "example": "Tech companies aim to be a meritocracy of ideas."
+  },
+  {
+    "term": "geopolitics",
+    "phonetic": "/ˌdʒiː.oʊˈpɒl.ɪ.tɪks/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "How geography, resources, and borders influence international politics and power dynamics.",
+    "example": "Semiconductor supply chains are now central to geopolitics."
+  },
+  {
+    "term": "leverage",
+    "phonetic": "/ˈlɛv.ər.ɪdʒ/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "Using a small input (like code, media, or borrowed capital) to produce an outsized result or strategic advantage.",
+    "example": "Software and media give creators massive leverage."
+  },
+  {
+    "term": "incentive",
+    "phonetic": "/ɪnˈsɛn.tɪv/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Something that motivates or encourages a person or organization to act in a particular way.",
+    "example": "Show me the incentive and I will show you the outcome."
+  },
+  {
+    "term": "resilient",
+    "phonetic": "/rɪˈzɪl.i.ənt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Able to withstand or recover quickly from difficult conditions, shocks, or failures.",
+    "example": "Distributed systems are designed to be resilient against single-node failures."
+  },
+  {
+    "term": "volatile",
+    "phonetic": "/ˈvɒl.ə.taɪl/",
+    "partOfSpeech": "adjective",
+    "category": "Economics",
+    "meaning": "Liable to change rapidly and unpredictably, especially for the worse.",
+    "example": "Cryptocurrency markets remain highly volatile."
+  },
+  {
+    "term": "trajectory",
+    "phonetic": "/trəˈdʒɛk.tər.i/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "The path, progression, or direction of development over time.",
+    "example": "That mentorship changed the trajectory of her career."
+  },
+  {
+    "term": "rhetoric",
+    "phonetic": "/ˈrɛt.ər.ɪk/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "The art of persuasive speaking or writing, sometimes used to describe impressive-sounding language lacking substance.",
+    "example": "Political rhetoric often overshadows actual policy details."
+  },
+  {
+    "term": "correlation",
+    "phonetic": "/ˌkɒr.əˈleɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A mutual relationship or statistical connection between two variables, though not necessarily cause and effect.",
+    "example": "Correlation does not imply causation."
+  },
+  {
+    "term": "causation",
+    "phonetic": "/kɔːˈzeɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "The relationship where one event or action directly produces or causes another.",
+    "example": "Controlled experiments help establish causation rather than mere correlation."
+  },
+  {
+    "term": "hypothesis",
+    "phonetic": "/haɪˈpɒθ.ə.sɪs/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A proposed explanation or educated guess made as a starting point for investigation and testing.",
+    "example": "We ran an A/B test to validate our pricing hypothesis."
+  },
+  {
+    "term": "autonomous",
+    "phonetic": "/ɔːˈtɒn.ə.məs/",
+    "partOfSpeech": "adjective",
+    "category": "AI & Tech",
+    "meaning": "Having the freedom or capability to act independently without continuous human control.",
+    "example": "Autonomous agents can plan and execute multi-step workflows."
+  },
+  {
+    "term": "decentralized",
+    "phonetic": "/diːˈsɛn.trə.laɪzd/",
+    "partOfSpeech": "adjective",
+    "category": "AI & Tech",
+    "meaning": "Controlled by several local offices or independent nodes rather than one single central authority.",
+    "example": "Bitcoin runs on a decentralized network of validators."
+  },
+  {
+    "term": "infrastructure",
+    "phonetic": "/ˈɪn.frə.strʌk.tʃər/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "The underlying physical or digital systems and foundations needed for an operation or society to function.",
+    "example": "Cloud data centers are the backbone of modern AI infrastructure."
+  },
+  {
+    "term": "exponential",
+    "phonetic": "/ˌɛk.spəˈnɛn.ʃəl/",
+    "partOfSpeech": "adjective",
+    "category": "Science",
+    "meaning": "Growing or increasing at a rapidly accelerating rate where the growth multiplies over time.",
+    "example": "Computing power experienced exponential growth for decades."
+  },
+  {
+    "term": "threshold",
+    "phonetic": "/ˈθrɛʃ.hoʊld/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "The point or level at which something begins to happen, take effect, or change.",
+    "example": "Once costs cross that threshold, solar becomes cheaper than coal."
+  },
+  {
+    "term": "coherent",
+    "phonetic": "/koʊˈhɪər.ənt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Logical, consistent, and clearly structured so all parts fit together.",
+    "example": "The founder presented a coherent long-term vision."
+  },
+  {
+    "term": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Very deep, intense, or showing great insight and significance.",
+    "example": "The printing press had a profound impact on literacy."
+  },
+  {
+    "term": "trivial",
+    "phonetic": "/ˈtrɪv.i.əl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Of little value, importance, or difficulty.",
+    "example": "Solving alignment is not a trivial engineering problem."
+  },
+  {
+    "term": "subtle",
+    "phonetic": "/ˈsʌt.əl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Delicate, understated, or so slight as to be difficult to notice or analyze.",
+    "example": "There is a subtle difference between confidence and arrogance."
+  },
+  {
+    "term": "lucrative",
+    "phonetic": "/ˈluː.krə.tɪv/",
+    "partOfSpeech": "adjective",
+    "category": "Business",
+    "meaning": "Producing a great deal of profit or financial reward.",
+    "example": "Enterprise software contracts can be extremely lucrative."
+  },
+  {
+    "term": "viable",
+    "phonetic": "/ˈvaɪ.ə.bəl/",
+    "partOfSpeech": "adjective",
+    "category": "Business",
+    "meaning": "Capable of working successfully; practical and feasible.",
+    "example": "Nuclear fusion is getting closer to being a commercially viable energy source."
+  },
+  {
+    "term": "scalable",
+    "phonetic": "/ˈskeɪ.lə.bəl/",
+    "partOfSpeech": "adjective",
+    "category": "Business",
+    "meaning": "Able to grow or handle vastly increased workload or demand without breaking or losing efficiency.",
+    "example": "SaaS products are highly scalable compared to consulting."
+  },
+  {
+    "term": "dilemma",
+    "phonetic": "/dɪˈlɛm.ə/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "A difficult situation requiring a choice between two equally undesirable or competing options.",
+    "example": "The innovator's dilemma makes incumbents hesitant to disrupt their own cash cows."
+  },
+  {
+    "term": "skepticism",
+    "phonetic": "/ˈskɛp.tɪ.sɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "A questioning attitude or doubt toward claims that lack strong evidence.",
+    "example": "Healthy skepticism is essential when evaluating bold health claims."
+  },
+  {
+    "term": "cynical",
+    "phonetic": "/ˈsɪn.ɪ.kəl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Believing that people are motivated purely by self-interest; distrustful of human sincerity.",
+    "example": "Don't confuse being cynical with being smart."
+  },
+  {
+    "term": "eloquent",
+    "phonetic": "/ˈɛl.ə.kwənt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Fluent, persuasive, and expressive in speaking or writing.",
+    "example": "She gave an eloquent defense of open scientific research."
+  },
+  {
+    "term": "articulate",
+    "phonetic": "/ɑːrˈtɪk.jə.lət/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Able to express complex thoughts and feelings clearly and effectively.",
+    "example": "He is remarkably articulate when explaining macroeconomic trends."
+  },
+  {
+    "term": "inherent",
+    "phonetic": "/ɪnˈhɪər.ənt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Existing in something as a permanent, essential, or characteristic attribute.",
+    "example": "There is inherent risk in any early-stage startup."
+  },
+  {
+    "term": "inevitable",
+    "phonetic": "/ɪnˈɛv.ɪ.tə.bəl/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Certain to happen; unavoidable.",
+    "example": "Consolidation in the AI market feels inevitable."
+  },
+  {
+    "term": "unprecedented",
+    "phonetic": "/ʌnˈprɛs.ɪ.dɛn.tɪd/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "Never done, known, or experienced before.",
+    "example": "The pace of model capability gains is unprecedented."
+  },
+  {
+    "term": "obsolete",
+    "phonetic": "/ˌɒb.səˈliːt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "No longer produced or used; out of date.",
+    "example": "Streaming made physical DVD rentals largely obsolete."
+  },
+  {
+    "term": "redundant",
+    "phonetic": "/rɪˈdʌn.dənt/",
+    "partOfSpeech": "adjective",
+    "category": "Vocabulary",
+    "meaning": "No longer needed or superfluous; in engineering, having backup components in case one fails.",
+    "example": "Airplanes use redundant flight computers for safety."
+  },
+  {
+    "term": "facilitate",
+    "phonetic": "/fəˈsɪl.ɪ.teɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To make an action or process easier or smoother.",
+    "example": "Digital payments facilitate instant cross-border commerce."
+  },
+  {
+    "term": "consolidate",
+    "phonetic": "/kənˈsɒl.ɪ.deɪt/",
+    "partOfSpeech": "verb",
+    "category": "Business",
+    "meaning": "To combine multiple things into a single more effective or coherent whole.",
+    "example": "Companies often consolidate tools to cut subscription bloat."
+  },
+  {
+    "term": "fluctuate",
+    "phonetic": "/ˈflʌk.tʃu.eɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To rise and fall irregularly in number, level, or amount.",
+    "example": "Energy prices fluctuate seasonally."
+  },
+  {
+    "term": "alleviate",
+    "phonetic": "/əˈliː.vi.eɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To make suffering, a deficiency, or a problem less severe.",
+    "example": "Building more housing helps alleviate rent pressure."
+  },
+  {
+    "term": "undermine",
+    "phonetic": "/ˌʌn.dərˈmaɪn/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To gradually weaken or erode the foundation, confidence, or effectiveness of something.",
+    "example": "Mixed messaging can undermine team trust."
+  },
+  {
+    "term": "speculate",
+    "phonetic": "/ˈspɛk.jə.leɪt/",
+    "partOfSpeech": "verb",
+    "category": "Vocabulary",
+    "meaning": "To form a theory or conjecture without firm evidence, or to invest hoping for quick profit despite high risk.",
+    "example": "Guests often speculate about upcoming Apple hardware."
+  },
+  {
+    "term": "hierarchy",
+    "phonetic": "/ˈhaɪ.rɑːr.ki/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "A system in which people or concepts are ranked one above the other according to status or authority.",
+    "example": "Flat startups try to minimize corporate hierarchy."
+  },
+  {
+    "term": "methodology",
+    "phonetic": "/ˌmɛθ.əˈdɒl.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A system of methods and principles used in a particular area of study or activity.",
+    "example": "Reviewers questioned the study's statistical methodology."
+  },
+  {
+    "term": "bottleneck",
+    "phonetic": "/ˈbɒt.əl.nɛk/",
+    "partOfSpeech": "noun",
+    "category": "Business",
+    "meaning": "A point of congestion or limitation that slows down an entire system or process.",
+    "example": "Chip packaging has become a major AI supply bottleneck."
+  },
+  {
+    "term": "longevity",
+    "phonetic": "/lɒnˈdʒɛv.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "Long life or long duration of existence.",
+    "example": "Sleep, strength training, and nutrition are pillars of longevity."
+  },
+  {
+    "term": "chronic",
+    "phonetic": "/ˈkrɒn.ɪk/",
+    "partOfSpeech": "adjective",
+    "category": "Science",
+    "meaning": "Persisting for a long time or constantly recurring, especially of an illness or problem.",
+    "example": "Chronic inflammation is linked to many metabolic diseases."
+  },
+  {
+    "term": "singularity",
+    "phonetic": "/ˌsɪŋ.ɡjʊˈlær.ɪ.ti/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A hypothetical future point where technological growth and AI become uncontrollable and irreversible, transforming civilization.",
+    "example": "Futurists debate how close we are to the technological singularity."
+  },
+  {
+    "term": "consciousness",
+    "phonetic": "/ˈkɒn.ʃəs.nəs/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The state of being awake and aware of one's surroundings, thoughts, and subjective experience.",
+    "example": "Whether machines can ever achieve consciousness is an open question."
+  },
+  {
+    "term": "deficit",
+    "phonetic": "/ˈdɛf.ɪ.sɪt/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "The amount by which something, especially money or government revenue, falls short of what is needed or spent.",
+    "example": "The federal budget deficit widened this fiscal year."
+  },
+  {
+    "term": "tariff",
+    "phonetic": "/ˈtær.ɪf/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A tax or duty imposed by a government on imported or exported goods.",
+    "example": "New tariffs raised the cost of imported electronics."
+  },
+  {
+    "term": "subsidy",
+    "phonetic": "/ˈsʌb.sɪ.di/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "Money granted by a government to assist an industry or business so prices remain low or competitive.",
+    "example": "Clean energy tax credits act as a production subsidy."
+  },
+  {
+    "term": "recession",
+    "phonetic": "/rɪˈsɛʃ.ən/",
+    "partOfSpeech": "noun",
+    "category": "Economics",
+    "meaning": "A period of temporary economic decline during which trade and industrial activity are reduced.",
+    "example": "Economists watch inverted yield curves as a recession signal."
+  },
+  {
+    "term": "bureaucracy",
+    "phonetic": "/bjʊəˈrɒk.rə.si/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "A system of administration marked by strict rules, layers of approval, and complex procedures.",
+    "example": "Excessive bureaucracy slows down infrastructure permits."
+  },
+  {
+    "term": "ideology",
+    "phonetic": "/ˌaɪ.diˈɒl.ə.dʒi/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "A system of ideas and ideals, especially one forming the basis of economic or political theory.",
+    "example": "Decisions should follow evidence rather than rigid ideology."
+  },
+  {
+    "term": "polarization",
+    "phonetic": "/ˌpoʊ.lə.raɪˈzeɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "category": "Politics & Law",
+    "meaning": "Division into two sharply contrasting groups or sets of opinions or beliefs.",
+    "example": "Algorithmic feeds can amplify political polarization."
+  },
+  {
+    "term": "consensus",
+    "phonetic": "/kənˈsɛn.səs/",
+    "partOfSpeech": "noun",
+    "category": "Vocabulary",
+    "meaning": "General agreement among a group of people.",
+    "example": "Scientific consensus forms after years of replicated studies."
+  },
+  {
+    "term": "phenomenon",
+    "phonetic": "/fɪˈnɒm.ɪ.nɒn/",
+    "partOfSpeech": "noun",
+    "category": "Science",
+    "meaning": "A fact, occurrence, or observable event, especially one whose cause or explanation is in question.",
+    "example": "Podcasts becoming a primary news source is a modern media phenomenon."
+  },
+  {
+    "term": "echo chamber",
+    "phonetic": "/ˈɛk.oʊ ˈtʃeɪm.bər/",
+    "partOfSpeech": "noun",
+    "category": "Psychology",
+    "meaning": "An environment where a person only encounters beliefs or opinions that reflect and reinforce their own.",
+    "example": "Curating diverse voices helps you escape an echo chamber."
+  },
+  {
+    "term": "altruism",
+    "phonetic": "/ˈæl.tru.ɪ.zəm/",
+    "partOfSpeech": "noun",
+    "category": "Philosophy",
+    "meaning": "The disinterested and selfless concern for the well-being of others.",
+    "example": "Effective altruism uses evidence to maximize charitable impact."
+  },
+  {
+    "term": "generative ai",
+    "phonetic": "/ˈdʒɛn.ər.ə.tɪv eɪ aɪ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "Artificial intelligence capable of creating new text, images, audio, code, or video from learned patterns.",
+    "example": "Generative AI has transformed creative workflows."
+  },
+  {
+    "term": "machine learning",
+    "phonetic": "/məˈʃiːn ˈlɜːr.nɪŋ/",
+    "partOfSpeech": "noun",
+    "category": "AI & Tech",
+    "meaning": "A branch of AI where computers learn patterns from data and improve without being explicitly programmed.",
+    "example": "Spam filters were one of the earliest uses of machine learning."
+  },
+  {
+    "term": "open source",
+    "phonetic": "/ˈoʊ.pən sɔːrs/",
+    "partOfSpeech": "adjective",
+    "category": "AI & Tech",
+    "meaning": "Software or models whose source code is publicly available for anyone to inspect, modify, and share.",
+    "example": "Open source AI models accelerate community innovation."
+  }
+]
